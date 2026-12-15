@@ -592,6 +592,7 @@ html.calm .spark{display:none !important}
   .colL .lecList:has(> .lec:nth-child(25)){grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 .lecMore{display:none}
+.lecMore[hidden]{display:none !important}   /* the button hides itself when the list is short */
 @media (max-width:1023px){
   .lecList.collapsed > .lec:nth-child(n+9){display:none}
   .lecMore{display:flex; align-items:center; justify-content:center; gap:8px; width:100%; margin-top:8px; min-height:44px; font:inherit; font-weight:700; font-size:.92rem;
